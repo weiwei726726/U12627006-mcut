@@ -30,7 +30,7 @@
 - [x] requirements.txt 已新增 docling 與 matplotlib
 - [x] GitHub 上沒有 PDF 與大量 JSON / MD 檔案
 - [x] 在 GitHub 網頁上打開 notebook，看得到儀表 
-### week 10：從計數到向量
+### week 11：從計數到向量
 
 - [x] 所有 7 個 `TODO` 檢查都通過，notebook **保留輸出**並存檔
 - [x] 反思 3 題已作答
