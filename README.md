@@ -53,3 +53,11 @@
   | D 依條文+標題 |  |  |
 - [x] **自己出題**：2 題，看 A、B、D 的排名
 - [x] (選做) 改一個設定再比較一次
+- [x] 所有 `✅` 檢查都通過，notebook **保留輸出**並存檔
+- [x] 反思 3 題已作答
+- [x] `week12_retrieval_eval.json` 已產生
+- [x] `src/rechunk_v2.py` 在專案裡
+- [x] `.gitignore` 已更新（第 0 節自動完成；`git status` 中**不應該**出現 `data/processed_v2/`）
+- [x] `README.md` 已新增 **Week 12** 任務清單與 hit@k 表格
+- [x] `AI_USAGE.md` 已新增 **Week 12** 段落
+- [x] commit & push，並**打開 GitHub 網頁確認**
