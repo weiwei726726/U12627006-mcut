@@ -61,3 +61,10 @@
 - [x] `README.md` 已新增 **Week 12** 任務清單與 hit@k 表格
 - [x] `AI_USAGE.md` 已新增 **Week 12** 段落
 - [x] commit & push，並**打開 GitHub 網頁確認**
+
+## Week 13: API key 設定與檢查
+- [x] 所有 ✅ 都出現，notebook **保留輸出**並存檔
+- [x] 反思已作答
+- [x] `AI_USAGE.md` 新增 **Week 13** 段落
+- [x] `git status`：**不應該出現 `.env`**
+- [x] commit & push，並打開 GitHub 網頁確認
